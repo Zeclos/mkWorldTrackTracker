@@ -38,7 +38,14 @@ import rkb1 from '@/assets/track_images/rKB1.png'
 import rci1 from '@/assets/track_images/rCI1.png'
 import rci2 from '@/assets/track_images/rCI2.png'
 import rvl1 from '@/assets/track_images/rVL1.png'
-
+import mbc2 from '@/assets/track_images/MBC2.png'
+import rdh2 from '@/assets/track_images/rDH2.png'
+import rsgb2 from '@/assets/track_images/rSGB2.png'
+import rws2 from '@/assets/track_images/rWS2.png'
+import raf2 from '@/assets/track_images/rAF2.png'
+import rdkp2 from '@/assets/track_images/rDKP2.png'
+import rktb2 from '@/assets/track_images/rKTB2.png'
+import sss2 from '@/assets/track_images/SSS2.png'
 
 export const tracks = [
     {
@@ -115,7 +122,7 @@ export const tracks = [
     },
     {
         id: 13,
-        name: "Koopa Troope Beach",
+        name: "Koopa Troopa Beach",
         image: rktb,
         connectsTo: [4, 2, 15, 14, 18]
     },
@@ -282,6 +289,54 @@ export const tracks = [
         id: 40,
         name: "SNES Vanilla Lake 1",
         image: rvl1,
+        connectsTo: []
+    },
+    {
+        id: 41,
+        name: "Mario Bros Circuit 2",
+        image: mbc2,
+        connectsTo: []
+    },
+    {
+        id: 42,
+        name: "Desert Hills 2",
+        image: rdh2,
+        connectsTo: []
+    },
+    {
+        id: 43,
+        name: "Shy Guy Bazaar 2",
+        image: rsgb2,
+        connectsTo: []
+    },
+    {
+        id: 44,
+        name: "Wario Stadium 2",
+        image: rws2,
+        connectsTo: []
+    },
+    {
+        id: 45,
+        name: "Airship Fortress 2",
+        image: raf2,
+        connectsTo: []
+    },    
+    {
+        id: 46,
+        name: "DK Pass 2",
+        image: rdkp2,
+        connectsTo: []
+    },    
+    {
+        id: 47,
+        name: "Koopa Troopa Beach 2",
+        image: rktb2,
+        connectsTo: []
+    },
+    {
+        id: 48,
+        name: "Salty Salty Speedway 2",
+        image: sss2,
         connectsTo: []
     },
 ]
